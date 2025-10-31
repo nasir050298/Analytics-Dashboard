@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Analytics Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css"/>
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo">
+          <!-- Simple Z-shaped logo -->
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <defs>
+              <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0" stop-color="#1fb6ff"/>
+                <stop offset="1" stop-color="#3a7bd5"/>
+              </linearGradient>
+            </defs>
+            <path d="M8 10h30a2 2 0 0 1 0 4H20l20 20a2 2 0 0 1-1.4 3.4H8a2 2 0 0 1 0-4h18L6.6 13.4A2 2 0 0 1 8 10Z" fill="url(#g)"/>
+          </svg>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a class="nav-item active" href="#">
+          <span class="icon">🏠</span>
+          <span>Home</span>
+        </a>
+        <a class="nav-item" href="#">
+          <span class="icon">📊</span>
+          <span>Dashboard</span>
+        </a>
+        <a class="nav-item" href="#">
+          <span class="icon">✍️</span>
+          <span>Content Creation</span>
+        </a>
+        <a class="nav-item" href="#">
+          <span class="icon">⚙️</span>
+          <span>System</span>
+        </a>
+        <a class="nav-item" href="#">
+          <span class="icon">👥</span>
+          <span>Prospects</span>
+        </a>
+        <a class="nav-item" href="#">
+          <span class="icon">📅</span>
+          <span>Meeting</span>
+        </a>
+
+        <div class="nav-spacer"></div>
+
+        <a class="nav-item" href="#">
+          <span class="icon">⚙️</span>
+          <span>Settings</span>
+        </a>
+        <a class="nav-item" href="#">
+          <span class="icon">🚪</span>
+          <span>Logout</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+      <!-- Topbar -->
+      <header class="topbar">
+        <div class="welcome">
+          <span>Welcome Back, <strong>Nasir</strong> 👋</span>
+        </div>
+        <div class="searchbar">
+          <input id="search" type="text" placeholder="Search here..." />
+          <button class="search-btn" aria-label="Search">🔎</button>
+        </div>
+        <div class="actions">
+          <button class="icon-btn" title="Help">❔</button>
+          <button class="icon-btn" title="Notifications">🔔</button>
+          <img class="avatar" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=64&auto=format&fit=crop" alt="User Avatar"/>
+        </div>
+      </header>
+
+      <!-- Date / Title -->
+      <section class="section-title">
+        <h2>Today | <span id="dateLabel">September 20</span></h2>
+      </section>
+
+      <!-- KPI Cards -->
+<section class="kpi-grid">
+  <div class="kpi" data-color="indigo">
+    <div class="kpi-icon">🧑‍🤝‍🧑</div>
+    <div>
+      <div class="kpi-value">3500</div>
+      <div class="kpi-label">People Contacted</div>
+    </div>
+  </div>
+
+  <div class="kpi" data-color="pink">
+    <div class="kpi-icon">📨</div>
+    <div>
+      <div class="kpi-value">80%</div>
+      <div class="kpi-label">Open Rate</div>
+    </div>
+  </div>
+
+  <div class="kpi" data-color="amber">
+    <div class="kpi-icon">💬</div>
+    <div>
+      <div class="kpi-value">30%</div>
+      <div class="kpi-label">Response Rate</div>
+    </div>
+  </div>
+
+  <div class="kpi" data-color="blue">
+    <div class="kpi-icon">📅</div>
+    <div>
+      <div class="kpi-value">300</div>
+      <div class="kpi-label">Meeting Booked</div>
+    </div>
+  </div>
+
+  <div class="kpi" data-color="violet">
+    <div class="kpi-icon">🧲</div>
+    <div>
+      <div class="kpi-value">257</div>
+      <div class="kpi-label">Converted Lead</div>
+    </div>
+  </div>
+
+  <div class="kpi" data-color="navy">
+    <div class="kpi-icon">💬</div>
+    <div>
+      <div class="kpi-value">300k</div>
+      <div class="kpi-label">Interaction on Post</div>
+    </div>
+  </div>
+
+  <div class="kpi" data-color="teal">
+    <div class="kpi-icon">📈</div>
+    <div>
+      <div class="kpi-value">2.5M</div>
+      <div class="kpi-label">Impression on Post</div>
+    </div>
+  </div>
+
+  <div class="kpi" data-color="green">
+    <div class="kpi-icon">🎯</div>
+    <div>
+      <div class="kpi-value">95%</div>
+      <div class="kpi-label">Conversion Rate</div>
+    </div>
+  </div>
+</section>
+
+
+
+      <!-- Tables -->
+      <section class="grid-2">
+        <!-- Schedule Table -->
+        <div class="card">
+          <div class="card-title">Schedule</div>
+          <div class="table">
+            <div class="thead">
+              <div># Time</div>
+              <div># Scheduled Post</div>
+              <div># Action</div>
+            </div>
+            <div class="tbody" id="scheduleRows"></div>
+          </div>
+        </div>
+
+        <!-- Meetings Table -->
+        <div class="card">
+          <div class="card-title">Meetings</div>
+          <div class="table">
+            <div class="thead">
+              <div># Meeting Time</div>
+              <div># Planned Meeting</div>
+              <div># Action</div>
+            </div>
+            <div class="tbody" id="meetingRows"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
